@@ -1,0 +1,63 @@
+{
+  "result_kind": "local replay diagnostic",
+  "model": "MiniCPM-o-4.5 + checkpoint-002000 LoRA + yield-head.pt",
+  "dev_samples": {
+    "static": 1000,
+    "dynamic": 1000
+  },
+  "eval_date": "2026-12-05",
+  "cutoff_s": 1.0,
+  "official_codabench_score": null,
+  "full_semantic_mean": null,
+  "cut_actual_delivery": {
+    "total": 400,
+    "passed": 282,
+    "pending": 13,
+    "failed": 105
+  },
+  "submission_alignment_pending": 104,
+  "subsets": {
+    "static": {
+      "cut_actual_delivery": {
+        "passed": 126,
+        "total": 200,
+        "pending": 7
+      },
+      "response_1s_confirmed": 8,
+      "response_1s_pending": 7,
+      "pause_pass": 156,
+      "response_latency_s": {
+        "mean_s": 1.8351906722030795,
+        "n": 182,
+        "median_s": 1.8595913467928769
+      },
+      "cut_stop_latency_s": {
+        "mean_s": 1.1129905319839324,
+        "n": 152,
+        "median_s": 0.8785175637155769
+      },
+      "empty": 84
+    },
+    "dynamic": {
+      "cut_actual_delivery": {
+        "passed": 156,
+        "total": 200,
+        "pending": 6
+      },
+      "response_1s_confirmed": 6,
+      "response_1s_pending": 4,
+      "pause_pass": 195,
+      "response_latency_s": {
+        "mean_s": 1.7928274463443337,
+        "n": 185,
+        "median_s": 1.8171223559230567
+      },
+      "cut_stop_latency_s": {
+        "mean_s": 0.9424765958703495,
+        "n": 186,
+        "median_s": 0.7391755699738862
+      },
+      "empty": 23
+    }
+  }
+}

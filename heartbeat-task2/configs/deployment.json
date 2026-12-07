@@ -1,0 +1,12 @@
+{
+  "model_repo": "openbmb/MiniCPM-o-4_5",
+  "model_revision": "fb09628e98b1f55d8d5b863e0eccfcdd11bff499",
+  "source_repo": "https://github.com/OpenBMB/MiniCPM-V.git",
+  "official_source_revision": "4dbbb6c58b6f8a004d6689028417296719f0831a",
+  "model_dir": "model",
+  "task": "Track I / Task 2 Online",
+  "init_vision": false,
+  "attention": "sdpa",
+  "dtype": "bfloat16",
+  "measured_training_prefix_tokens": 70
+}

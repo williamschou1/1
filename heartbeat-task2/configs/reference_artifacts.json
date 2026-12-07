@@ -1,0 +1,7 @@
+{
+  "adapter_sha256": "3e38078dc123310b983e3e2b008fa094d838bff234c129708877e8a0993e5cac",
+  "yield_head_sha256": "a611c6d819f948121c6ad1a27466e0494e899aefa1d63830b88e214a918c4b22",
+  "official_baseline_revision": "9065e1bc0aa7664823ccec5f6062fe09111d384b",
+  "adapter_step": 2000,
+  "yield_threshold": 3.1701835578042936
+}
